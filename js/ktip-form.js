@@ -97,6 +97,7 @@
       add('_subject', 'K-Tip Agreement signed: ' + v('full_name'));
       add('_template', 'table');
       add('_captcha', 'false'); // skip FormSubmit's reCAPTCHA interstitial so submissions forward without a client click-through
+      add('_cc', 'cameron@freebyrd.pro'); // backup copy so delivery can be monitored
       add('_next', new URL('thank-you.html', location.href).href);
       add('email', v('email'));
       add('Client name', v('full_name'));
